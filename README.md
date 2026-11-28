@@ -16,6 +16,11 @@ A mobile puzzle game prototype inspired by *Parking Jam*, built with **Unity (C#
 
 ## 📂 Project Structure (Where to look)
 The core C# scripts are located in `Assets/Scripts/`:
-* `CarMovement.cs` — grid/axis movement logic and collision checks.
-* `GameManager.cs` — move counter, win/lose conditions, and level state management.
-* `ShopManager.cs` — in-game currency logic and level unlocking system.
+* `BuyNewMap.cs` — purchase a map with money. 
+* `CarController.cs` — move counter, win/lose conditions, level state management, grid/axis movement logic and collision checks.
+* `OpenScene.cs` — opening a new scene.
+* `SelectLevel.cs` — level unlocking system.
+* `SelectMap.cs` — map unlocking system.
+* `SetCurrentLevel.cs` — level designation.
+* `SetMoney.cs` — in-game currency logic.
+* `StartGame.cs` — start of the game, display of victory/defeat.
